@@ -11,13 +11,24 @@ from .checkpoint import load_model
 from .data import QualityData
 from .evaluate import evaluate
 from .losses import quality_loss
-from .utils import TEACHERS, configure_runtime, save_checkpoint, save_json, sha256
+from .utils import TEACHERS, configure_runtime, read_json, save_checkpoint, save_json, sha256
 
 
 def train(args):
     configure_runtime()
     output = Path(args.output)
     output.mkdir(parents=True, exist_ok=True)
+    if (output / "fit_results.json").exists():
+        completed = read_json(output / "fit_results.json")
+        expected = {"teacher": args.teacher, "split": read_json(args.split_file)["index"],
+                    "base_sha256": sha256(args.base_weights),
+                    "manifest_sha256": sha256(args.manifest), "split_sha256": sha256(args.split_file)}
+        if any(completed.get(k) != v for k, v in expected.items()):
+            raise ValueError("Completed output belongs to a different experiment")
+        if sha256(output / "best.pt") != completed["best_sha256"]:
+            raise ValueError("Completed best checkpoint SHA256 mismatch")
+        print("Training already complete; selected checkpoint verified.", flush=True)
+        return
     data = QualityData(args.manifest, args.split_file, args.data_root, args.teacher, args.device)
     model = load_model(args.base_weights, device=args.device, encoder_chunk=args.encoder_chunk)
     opt = torch.optim.AdamW([

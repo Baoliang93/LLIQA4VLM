@@ -38,3 +38,5 @@ hvi, zerodce, gamma, clahe, msrcr
 `splits/split_XX.json` maps every `scene_id` to `train`, `validation` or `test`. The ten files preserve the existing splits; do not generate new random splits to reproduce the released table. The larger `source_splits.json` preserves the original full row-role archive, including unenhanced input rows. The portable manifest excludes those input rows and retains original row IDs for audits.
 
 No API credentials, absolute server paths, image descriptions or reference images are needed by the model's forward pass. Archived reference/enhancement descriptions and judgments can accompany the external annotation release for provenance; training uses only the score fields above.
+
+`source_pairs.jsonl` separately records original low-light/reference image paths and hashes per `sample_id`, using `lowlight/<sample_id>.png` and `reference/<sample_id>.png`. These files are included for provenance and are never read by `QualityData` or the model.

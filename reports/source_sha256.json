@@ -1,0 +1,31 @@
+{
+  "files": {
+    "configs/full_model.json": "c2a7179fbfac0f6b1ad9e8bde14adf40337e044f6e9283265e2144efb16c7a2f",
+    "lliqa4vlm/__init__.py": "de7eb7390f6e94b1ae023ef9a456786eec62c18a8bb82aa1f5e334db20070374",
+    "lliqa4vlm/annotation_scoring.py": "0d3b562c9db9d66b2b0276499a7030c0b4ad468bd9cccaf956b87692cd204c60",
+    "lliqa4vlm/checkpoint.py": "73bc66ab44f25b1457a9f2a140c197fcefd3108968c8067eecabab010f884a81",
+    "lliqa4vlm/data.py": "1c0e3123638be7bdee075741d7ae1d55f0d410ab19df08a27e20959ff8bdb430",
+    "lliqa4vlm/evaluate.py": "289c36a4e78e29af7bc35d415bb5a417235dfac42548f04a19c876c0b625bb1d",
+    "lliqa4vlm/infer.py": "655b63bd4043e5bff05a6f34bda56184405b8a9e8947824efa5c9e6f93ad7411",
+    "lliqa4vlm/losses.py": "1c359b2d67ce70cc2922db3d7e51649011e7a5dc1950d379f799a80d78d4fefe",
+    "lliqa4vlm/metrics.py": "dfa60e9b00dfb105d560c6c4a0527f5f4823f0467b83afa5cae65c167dd38eaa",
+    "lliqa4vlm/model.py": "d08a7e8136fc5cfcf7ee7abfe3104486513e63e41819f468ecc701dfbdb792ae",
+    "lliqa4vlm/third_party/__init__.py": "a5e8748000473145bd8e6191a8182335b2390d9e290a19c2e2d5f68aeb720f76",
+    "lliqa4vlm/third_party/fast_soft_sort/LICENSE": "0a3428546fa34277a64d60b372f74f880a1aa9a30b6c96ac76d30740b6ad9326",
+    "lliqa4vlm/third_party/fast_soft_sort/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lliqa4vlm/third_party/fast_soft_sort/numpy_ops.py": "3e7764e6f75c63fbe6b465959c42452069c17f4e63d7e545e2b757eae3b50577",
+    "lliqa4vlm/third_party/fast_soft_sort/provenance.json": "21e8dfa1b65cec67200cf4f887026fa62466399c676847f0bc318209c0f8e7a4",
+    "lliqa4vlm/third_party/fast_soft_sort/pytorch_ops.py": "48c24f051f7ab3eaabd28c500b7287506bf19ec142dfbe778523e8c5deb5afa2",
+    "lliqa4vlm/third_party/fast_soft_sort/third_party/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lliqa4vlm/third_party/fast_soft_sort/third_party/isotonic.py": "1f0675cfa05dbab18332b2e6c7da925a40c08b617145af214e03644cb185ceab",
+    "lliqa4vlm/train.py": "d4d6dfcac69a1178aa8b02466d2d67294b2e9095cf9148617049e2adef061f83",
+    "lliqa4vlm/utils.py": "806b97e3502f29f941bc5dfb43340b092378944704f9e3e57a350beaa58b929c",
+    "lliqa4vlm/views.py": "a4a9e0b1bb552057480bda5326d73207b90f7a250186a4348dcaee37a286b7c6",
+    "pyproject.toml": "90a5ff936673472c724bef048443894265e9379c87e1b7a30e62e9f60cd75735",
+    "requirements-tested.txt": "27de66b01a296201fef615e795c682315453669c84b9a237945b27097fe78cb2",
+    "scripts/evaluate_all.py": "a4164aaf87759d22ca14eeb317b5d1c2f992f539a0eaf4a2057422bdab95d835",
+    "scripts/summarize.py": "db72b1f5bb130b5514dd40fe30a7076acf9390c8a3182a6cfeba9a22934e54a4",
+    "scripts/verify_assets.py": "aa5cbd956dce60cfd57698918dffee31941b50d83d040c3d592a6be66a718619",
+    "tests/test_core.py": "3c64b64ef1ce65cdeef26d7c31e98a9ecc22c239e755b16b9c71b1e6d9936539"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "file": "dataset.tar",
+  "sha256": "d3025b4c3e1c606b44ecbc7ad32ff7eaf22d28f3f1698d119e0732916f7f0f5b",
+  "bytes": 6777722880,
+  "images": 18040,
+  "input_groups_by_dataset": {
+    "lol_v1": 15,
+    "lol_v2_real": 789,
+    "lol_v2_synthetic": 1000
+  },
+  "all_image_bytes_checked_against_manifest": true,
+  "seconds": 50.464632511138916,
+  "source_pairs_included": true,
+  "enhanced_images": 18040,
+  "lowlight_images": 1804,
+  "reference_images": 1804,
+  "total_image_files": 21648
+}

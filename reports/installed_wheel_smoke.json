@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "wheel_sha256": "ff9aac3d037a17fdcafd7ae52fb0d78c61af5250c250b66dbf10a62d605dddb2",
+  "unittest_count": 6,
+  "installed_wheel_inference": {
+    "teacher": "qwen",
+    "split": 0,
+    "score": 59.06507873535156,
+    "dimensions": {
+      "objects": 61.938446044921875,
+      "attributes": 51.4528694152832,
+      "relations": 47.051063537597656,
+      "details": 23.200855255126953
+    }
+  },
+  "cwd_outside_repository": true,
+  "legacy_experiment_imports_required": false
+}

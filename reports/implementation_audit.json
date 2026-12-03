@@ -1,0 +1,205 @@
+{
+  "passed": true,
+  "all30_groups_labels_and_metrics": [
+    {
+      "teacher": "qwen",
+      "split": 0,
+      "groups_labels_dimensions_order_and_metrics_exact": true,
+      "training_sampler_exact": true
+    },
+    {
+      "teacher": "qwen",
+      "split": 1,
+      "groups_labels_dimensions_order_and_metrics_exact": true,
+      "training_sampler_exact": true
+    },
+    {
+      "teacher": "qwen",
+      "split": 2,
+      "groups_labels_dimensions_order_and_metrics_exact": true,
+      "training_sampler_exact": true
+    },
+    {
+      "teacher": "qwen",
+      "split": 3,
+      "groups_labels_dimensions_order_and_metrics_exact": true,
+      "training_sampler_exact": true
+    },
+    {
+      "teacher": "qwen",
+      "split": 4,
+      "groups_labels_dimensions_order_and_metrics_exact": true,
+      "training_sampler_exact": true
+    },
+    {
+      "teacher": "qwen",
+      "split": 5,
+      "groups_labels_dimensions_order_and_metrics_exact": true,
+      "training_sampler_exact": true
+    },
+    {
+      "teacher": "qwen",
+      "split": 6,
+      "groups_labels_dimensions_order_and_metrics_exact": true,
+      "training_sampler_exact": true
+    },
+    {
+      "teacher": "qwen",
+      "split": 7,
+      "groups_labels_dimensions_order_and_metrics_exact": true,
+      "training_sampler_exact": true
+    },
+    {
+      "teacher": "qwen",
+      "split": 8,
+      "groups_labels_dimensions_order_and_metrics_exact": true,
+      "training_sampler_exact": true
+    },
+    {
+      "teacher": "qwen",
+      "split": 9,
+      "groups_labels_dimensions_order_and_metrics_exact": true,
+      "training_sampler_exact": true
+    },
+    {
+      "teacher": "deepseek_flash",
+      "split": 0,
+      "groups_labels_dimensions_order_and_metrics_exact": true,
+      "training_sampler_exact": true
+    },
+    {
+      "teacher": "deepseek_flash",
+      "split": 1,
+      "groups_labels_dimensions_order_and_metrics_exact": true,
+      "training_sampler_exact": true
+    },
+    {
+      "teacher": "deepseek_flash",
+      "split": 2,
+      "groups_labels_dimensions_order_and_metrics_exact": true,
+      "training_sampler_exact": true
+    },
+    {
+      "teacher": "deepseek_flash",
+      "split": 3,
+      "groups_labels_dimensions_order_and_metrics_exact": true,
+      "training_sampler_exact": true
+    },
+    {
+      "teacher": "deepseek_flash",
+      "split": 4,
+      "groups_labels_dimensions_order_and_metrics_exact": true,
+      "training_sampler_exact": true
+    },
+    {
+      "teacher": "deepseek_flash",
+      "split": 5,
+      "groups_labels_dimensions_order_and_metrics_exact": true,
+      "training_sampler_exact": true
+    },
+    {
+      "teacher": "deepseek_flash",
+      "split": 6,
+      "groups_labels_dimensions_order_and_metrics_exact": true,
+      "training_sampler_exact": true
+    },
+    {
+      "teacher": "deepseek_flash",
+      "split": 7,
+      "groups_labels_dimensions_order_and_metrics_exact": true,
+      "training_sampler_exact": true
+    },
+    {
+      "teacher": "deepseek_flash",
+      "split": 8,
+      "groups_labels_dimensions_order_and_metrics_exact": true,
+      "training_sampler_exact": true
+    },
+    {
+      "teacher": "deepseek_flash",
+      "split": 9,
+      "groups_labels_dimensions_order_and_metrics_exact": true,
+      "training_sampler_exact": true
+    },
+    {
+      "teacher": "gpt6_luna",
+      "split": 0,
+      "groups_labels_dimensions_order_and_metrics_exact": true,
+      "training_sampler_exact": true
+    },
+    {
+      "teacher": "gpt6_luna",
+      "split": 1,
+      "groups_labels_dimensions_order_and_metrics_exact": true,
+      "training_sampler_exact": true
+    },
+    {
+      "teacher": "gpt6_luna",
+      "split": 2,
+      "groups_labels_dimensions_order_and_metrics_exact": true,
+      "training_sampler_exact": true
+    },
+    {
+      "teacher": "gpt6_luna",
+      "split": 3,
+      "groups_labels_dimensions_order_and_metrics_exact": true,
+      "training_sampler_exact": true
+    },
+    {
+      "teacher": "gpt6_luna",
+      "split": 4,
+      "groups_labels_dimensions_order_and_metrics_exact": true,
+      "training_sampler_exact": true
+    },
+    {
+      "teacher": "gpt6_luna",
+      "split": 5,
+      "groups_labels_dimensions_order_and_metrics_exact": true,
+      "training_sampler_exact": true
+    },
+    {
+      "teacher": "gpt6_luna",
+      "split": 6,
+      "groups_labels_dimensions_order_and_metrics_exact": true,
+      "training_sampler_exact": true
+    },
+    {
+      "teacher": "gpt6_luna",
+      "split": 7,
+      "groups_labels_dimensions_order_and_metrics_exact": true,
+      "training_sampler_exact": true
+    },
+    {
+      "teacher": "gpt6_luna",
+      "split": 8,
+      "groups_labels_dimensions_order_and_metrics_exact": true,
+      "training_sampler_exact": true
+    },
+    {
+      "teacher": "gpt6_luna",
+      "split": 9,
+      "groups_labels_dimensions_order_and_metrics_exact": true,
+      "training_sampler_exact": true
+    }
+  ],
+  "view_packs": [
+    {
+      "training": false,
+      "images": 32,
+      "views": 672,
+      "pixels_owners_weights_bitwise_equal": true
+    },
+    {
+      "training": true,
+      "images": 128,
+      "views": 1594,
+      "pixels_owners_weights_bitwise_equal": true
+    }
+  ],
+  "entire_model_state_bitwise_equal": true,
+  "same_pack_output_bitwise_equal": false,
+  "same_pack_normalized_score_max_abs_error": 5.960464477539063e-08,
+  "same_pack_normalized_dimension_max_abs_error": 8.940696716308594e-08,
+  "native_base_reconstructed_without_python_pickle": true,
+  "cuda_gpu": 1
+}

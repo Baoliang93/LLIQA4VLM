@@ -1,0 +1,8 @@
+{
+  "loss_value_bitwise_equal_to_original": true,
+  "loss_gradients_bitwise_equal_to_original": true,
+  "identical_precomputed_task_features": true,
+  "cuda_index_add_repeats": 8,
+  "fusion_feature_max_abs_difference": 9.5367431640625e-07,
+  "resulting_0_100_score_max_abs_difference": 1.52587890625e-05
+}

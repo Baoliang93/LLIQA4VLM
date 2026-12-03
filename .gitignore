@@ -6,8 +6,11 @@ __pycache__/
 .env
 .env.*
 data/
+assets/
 weights/
 runs/
+build/
+dist/
 release_assets/
 *.pt
 *.pth

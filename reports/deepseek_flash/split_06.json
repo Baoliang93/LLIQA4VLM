@@ -1,0 +1,87 @@
+{
+  "teacher": "deepseek_flash",
+  "split": 6,
+  "weights_sha256": "d3c2376d891bf88e412e5f61796de45d7c6f7b009f577b7ee839834a14ec43ce",
+  "source_checkpoint_sha256": "fd418867c78ed1a8d6d7d18f13542bc8233be20119f173a3a1939eb04c9143ed",
+  "manifest_sha256": "608ac5769b69cb484288f331151253854e8609221b09973f29d82bc826ca02e8",
+  "split_sha256": "0c0ddf3a4daac36a7a84b6d626932f1d7e78e0e06a145a10ea8b5a6ce5538be3",
+  "fresh_rgb_inference": true,
+  "image_batch": 32,
+  "encoder_chunk": 128,
+  "seconds": 138.93291974067688,
+  "prediction_max_abs_difference": 1.52587890625e-05,
+  "dimension_max_abs_difference": 1.52587890625e-05,
+  "predictions_bitwise_equal": false,
+  "dimensions_bitwise_equal": false,
+  "metric_differences": {
+    "global_plcc": -8.73842442850048e-10,
+    "global_srcc": -3.850940735183883e-07,
+    "within_plcc": 3.943011250839845e-09,
+    "within_srcc": 0.0,
+    "selected_mean": 0.0
+  },
+  "metrics": {
+    "n": 367,
+    "selected_mean": 69.42078923798303,
+    "oracle_mean": 77.47088700106907,
+    "regret": 8.050097763086045,
+    "best_fixed_train_method": "uretinex",
+    "best_fixed_mean": 66.90924231228931,
+    "gain_vs_fixed": 2.511546925693718,
+    "random_expected_mean": 63.51963676008315,
+    "top1_accuracy_excluding_allties": 0.22888283378746593,
+    "near_best_1": 0.2506811989100817,
+    "near_best_5": 0.44686648501362397,
+    "within_plcc": 0.4966937774960586,
+    "within_srcc": 0.44882156023523584,
+    "global": {
+      "n": 3670,
+      "plcc": 0.7071819807540859,
+      "srcc": 0.584804109435332
+    },
+    "mae": 12.214312916731835,
+    "rmse": 15.496841752421982,
+    "dimensions": {
+      "objects": {
+        "valid": 3670,
+        "coverage": 1.0,
+        "correlation": {
+          "n": 3670,
+          "plcc": 0.6489559336125416,
+          "srcc": 0.507932332108931
+        },
+        "mae": 13.492079121580547
+      },
+      "attributes": {
+        "valid": 3670,
+        "coverage": 1.0,
+        "correlation": {
+          "n": 3670,
+          "plcc": 0.6003157080563738,
+          "srcc": 0.5228061127353433
+        },
+        "mae": 13.127713249315322
+      },
+      "relations": {
+        "valid": 3670,
+        "coverage": 1.0,
+        "correlation": {
+          "n": 3670,
+          "plcc": 0.5455811823687075,
+          "srcc": 0.4526681227475882
+        },
+        "mae": 16.79632538094724
+      },
+      "details": {
+        "valid": 1050,
+        "coverage": 0.28610354223433243,
+        "correlation": {
+          "n": 1050,
+          "plcc": 0.6074502703454128,
+          "srcc": 0.6327253548132845
+        },
+        "mae": 23.70721530354212
+      }
+    }
+  }
+}

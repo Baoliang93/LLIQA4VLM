@@ -62,7 +62,7 @@ python -m unittest discover -s tests -v
 
 | Asset | Link | Contents |
 |---|---|---|
-| Enhanced-image dataset | [Dataset placeholder](https://example.com/LLIQA4VLM/ae18e246c4e44831b79888339d7c3495/dataset.tar) | `enhanced/<method>/<sample_id>.png` |
+| Image dataset | [Dataset placeholder](https://example.com/LLIQA4VLM/ae18e246c4e44831b79888339d7c3495/dataset.tar) | Enhanced images, original low-light inputs and normal-exposure references |
 | Annotations | [Annotation placeholder](https://example.com/LLIQA4VLM/ae18e246c4e44831b79888339d7c3495/annotations.tar) | Portable image manifest, VLM total/dimension scores; archived descriptions/judgments |
 | Model weights | [Checkpoint placeholder](https://example.com/LLIQA4VLM/ae18e246c4e44831b79888339d7c3495/weights.tar) | Shared public visual base + 3×10 adapted checkpoints |
 
@@ -74,8 +74,11 @@ Expected extracted asset layout:
 assets/
 ├── enhanced/
 │   └── <method>/<sample_id>.png
+├── lowlight/<sample_id>.png
+├── reference/<sample_id>.png
 ├── annotations/
-│   └── samples.jsonl
+│   ├── samples.jsonl
+│   └── source_pairs.jsonl
 └── weights/
     ├── base_visual.pt
     ├── qwen/split_00.pt ... split_09.pt
@@ -113,6 +116,8 @@ Each `samples.jsonl` row contains `sample_id`, `scene_id`, dataset/method identi
 The released training targets use the original VLM fact assignments (`raw_dimension_scores`), as in the archived experiments. Raw annotation records also retain an optional deterministic exact-fact-corrected score; that is a separate score and must not replace the manifest targets. Exact prompts and label definitions are in [docs/ANNOTATION_PROTOCOL.md](docs/ANNOTATION_PROTOCOL.md).
 
 Normal-exposure reference images were used by the **offline annotation procedure**. They are unnecessary for training or inference of this no-reference model. Missing dimension labels remain missing and are masked during auxiliary supervision. The offline annotation total renormalizes weights over valid dimensions; missing dimensions are not assigned zero.
+
+The image archive also preserves the 1,804 original low-light inputs and 1,804 normal-exposure references for annotation provenance. Their image paths and hashes are in `source_pairs.jsonl`; the no-reference model only reads the enhanced-image manifest.
 
 ## Single-image inference
 
@@ -191,7 +196,13 @@ Training starts from the shared public visual base and newly seeded head/LoRA, n
 
 ## Reproducibility verification
 
-The release is being checked using the cleaned implementation, not only copied historical metric files. Reports in [reports/](reports/) record the original checkpoint hashes, exported checkpoint hashes, fresh RGB prediction differences, and per-split global/within-input metrics. The final 30-checkpoint verification summary is the source for the released result table.
+**All30 checkpoints passed fresh RGB re-evaluation using the cleaned implementation.** Reports in [reports/](reports/) record source/exported checkpoint hashes, prediction differences and every split's metrics. The following results are mean ± sample standard deviation over the ten held-out splits.
+
+| Teacher | Global PLCC | Global SRCC | Within-input PLCC | Within-input SRCC | Selected true score |
+|---|---:|---:|---:|---:|---:|
+| qwen | 0.7052 ± 0.0255 | 0.5843 ± 0.0327 | 0.4234 ± 0.0135 | 0.3658 ± 0.0170 | 60.6616 ± 0.6290 |
+| deepseek_flash | 0.7263 ± 0.0269 | 0.5963 ± 0.0295 | 0.4927 ± 0.0172 | 0.4496 ± 0.0134 | 69.9678 ± 0.9906 |
+| gpt6_luna | 0.7658 ± 0.0228 | 0.6301 ± 0.0298 | 0.4523 ± 0.0117 | 0.4318 ± 0.0156 | 63.3541 ± 1.0802 |
 
 The migration audit checks every split's scene grouping, candidate order, teacher targets, missing dimension labels and exact list sampling; whole-image pixels, random training crops and deterministic evaluation view packs; complete model-state equality; and numerical prediction agreement. Small floating-point differences are reported rather than silently rounded away.
 
