@@ -1,8 +1,9 @@
 {
-  "status": "PLACEHOLDER_NOT_LIVE",
+  "status": "PLACEHOLDER_FOR_DATASET_AND_WEIGHTS_ONLY",
   "base_url": "https://example.com/LLIQA4VLM/ae18e246c4e44831b79888339d7c3495/",
   "dataset": "https://example.com/LLIQA4VLM/ae18e246c4e44831b79888339d7c3495/dataset.tar",
-  "annotations": "https://example.com/LLIQA4VLM/ae18e246c4e44831b79888339d7c3495/annotations.tar",
+  "annotations": "annotations/",
   "weights": "https://example.com/LLIQA4VLM/ae18e246c4e44831b79888339d7c3495/weights.tar",
-  "note": "Reserved example.com placeholder URLs. Replace with hosted release URLs before distributing data."
+  "note": "Annotations are committed in annotations/. Dataset and model weight URLs are reserved example.com placeholders; replace them with hosted release URLs.",
+  "annotations_hosting": "included_in_repository"
 }

@@ -1,0 +1,53 @@
+{
+  "algorithm": "sha256",
+  "files": {
+    "README.md": {
+      "bytes": 2241,
+      "sha256": "fab9a99d2b1cd044aa1a35af16849e964632790b86c4f8fda06527e65e5855b8"
+    },
+    "protocol/prompts.json": {
+      "bytes": 2821,
+      "sha256": "ba8c740d68849eb1b459c6cec275f7870d2988ccfa74bc72aca8cd4647cd4fc0"
+    },
+    "protocol/scoring.py": {
+      "bytes": 7051,
+      "sha256": "0d3b562c9db9d66b2b0276499a7030c0b4ad468bd9cccaf956b87692cd204c60"
+    },
+    "provenance.json": {
+      "bytes": 669,
+      "sha256": "76ca9570232ef193c50d06df4471e9320fd89cb27d66f980861c6741909a2e0e"
+    },
+    "raw/deepseek_flash/captions.jsonl.gz": {
+      "bytes": 5871657,
+      "sha256": "24db038b8a5d2fe1feee39a7a262f2b270d032cc4b80111b9abbf6725c5c378e"
+    },
+    "raw/deepseek_flash/scores.jsonl.gz": {
+      "bytes": 9904735,
+      "sha256": "c82f0b52b7d7088742e16a6e300d7dfb99de4d0962d72c4952d1a3e2261cd79f"
+    },
+    "raw/gpt6_luna/captions.jsonl.gz": {
+      "bytes": 4472349,
+      "sha256": "f8ef0089535e860fa0b9b707a133662b472aa5b8c4c5be3e76f13dca351f5e34"
+    },
+    "raw/gpt6_luna/scores.jsonl.gz": {
+      "bytes": 8565500,
+      "sha256": "d136772235e4e83b6032b624cdba9752c4a5c638be3dba5d2e56c4babec54242"
+    },
+    "raw/qwen/captions.jsonl.gz": {
+      "bytes": 6413784,
+      "sha256": "b3c98f9037eb58f0f4d14d63baf3649e6d29f6bfd0b7371e7081af523ec8b9c5"
+    },
+    "raw/qwen/scores.jsonl.gz": {
+      "bytes": 15019744,
+      "sha256": "18f006a181b65ca29f6e072675ba1cbb2c38c1502a6db3139cead3e32509efa1"
+    },
+    "samples.jsonl": {
+      "bytes": 11317392,
+      "sha256": "608ac5769b69cb484288f331151253854e8609221b09973f29d82bc826ca02e8"
+    },
+    "source_pairs.jsonl": {
+      "bytes": 791297,
+      "sha256": "7ac8c93d697a5593c43043b58d4ba76590a58d8203558dd863c4f9e2d6f0350d"
+    }
+  }
+}

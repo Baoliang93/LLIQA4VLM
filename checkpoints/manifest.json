@@ -357,7 +357,8 @@
   ],
   "manifest": {
     "file": "annotations/samples.jsonl",
-    "sha256": "608ac5769b69cb484288f331151253854e8609221b09973f29d82bc826ca02e8"
+    "sha256": "608ac5769b69cb484288f331151253854e8609221b09973f29d82bc826ca02e8",
+    "storage": "repository"
   },
   "source_items_sha256": "5fd25d5dd5d23d05cc188a09db07f40820dbdbdfc82068bd859441f9d79a1f33",
   "source_splits_sha256": "a70ee11bd19255e10a36040cd36b4b3eff4678d5fff6217933936fdab286de79",

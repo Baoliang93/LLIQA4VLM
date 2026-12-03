@@ -1,0 +1,35 @@
+{
+  "qwen": {
+    "scores": 18040,
+    "captions": 19844,
+    "score_models": [
+      "qwen-plus"
+    ],
+    "prompt_versions": [
+      "judge_fact_v5"
+    ],
+    "dimension_labels_match_training_manifest": true
+  },
+  "deepseek_flash": {
+    "scores": 18040,
+    "captions": 19844,
+    "score_models": [
+      "deepseek-flash"
+    ],
+    "prompt_versions": [
+      "judge_fact_v5"
+    ],
+    "dimension_labels_match_training_manifest": true
+  },
+  "gpt6_luna": {
+    "scores": 18040,
+    "captions": 19844,
+    "score_models": [
+      "gpt-6-luna"
+    ],
+    "prompt_versions": [
+      "judge_fact_v5"
+    ],
+    "dimension_labels_match_training_manifest": true
+  }
+}

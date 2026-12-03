@@ -24,4 +24,4 @@ CUDA index-add fusion is not guaranteed bitwise reproducible. Repeating fusion e
 
 Targets use raw_dimension_scores, the exact original training target definition. No labels, weights, test partitions, score calibration or model selection were changed during verification.
 
-per_split.csv contains paired original/retested metrics for every checkpoint. Each teacher directory contains full metrics, prediction differences and source/exported checkpoint hashes. Raw prediction arrays remain in the external verification/annotation asset bundle.
+per_split.csv contains paired original/retested metrics for every checkpoint. Each teacher directory contains full metrics, prediction differences and source/exported checkpoint hashes. Raw prediction arrays are preserved in the server-side verification archive; the public evaluation commands regenerate them from the released weights. All VLM annotation records are committed in annotations/.

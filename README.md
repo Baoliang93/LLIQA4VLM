@@ -1,6 +1,10 @@
-# LLIQA4VLM
+# From Human Vision to VLM Perception: Rethinking Low-Light Image Enhancement Quality
 
-**Low-Light Image Quality Assessment for Vision-Language Models**
+**LLIQA4VLM** — Code, data splits, and checkpoints for the paper.
+
+[![Figure 1: Different criteria, different enhancement choices.](figures/fig1.png)](figures/fig1.pdf)
+
+*Figure 1. Different criteria, different choices. Human-oriented appearance and VLM semantic perception emphasize different evidence and favor different enhancement outputs. Highlights identify the best scores among ten enhancers.*
 
 LLIQA4VLM predicts the quality of an enhanced low-light image for a target vision-language model (VLM). It is a **no-reference** predictor: inference uses the enhanced RGB image alone. Separate checkpoints learn the quality labels produced by Qwen, DeepSeek and GPT.
 
@@ -58,12 +62,12 @@ python -m unittest discover -s tests -v
 
 ## Downloads
 
-**The following links are placeholders, not live downloads.** They use the reserved `example.com` domain and will be replaced with hosted dataset, annotation and checkpoint links. The same URLs are recorded in [downloads.json](downloads.json).
+**Annotations are included directly in this repository:** [annotations/](annotations/). Only the image dataset and model weights use external downloads. Their links below are placeholders on the reserved `example.com` domain and will be replaced with hosted release URLs. The same locations are recorded in [downloads.json](downloads.json).
 
 | Asset | Link | Contents |
 |---|---|---|
 | Image dataset | [Dataset placeholder](https://example.com/LLIQA4VLM/ae18e246c4e44831b79888339d7c3495/dataset.tar) | Enhanced images, original low-light inputs and normal-exposure references |
-| Annotations | [Annotation placeholder](https://example.com/LLIQA4VLM/ae18e246c4e44831b79888339d7c3495/annotations.tar) | Portable image manifest, VLM total/dimension scores; archived descriptions/judgments |
+| Annotations | [Included in this repository](annotations/) | Training labels, source-pair manifest, and original VLM descriptions/judgments (~62.4 MB) |
 | Model weights | [Checkpoint placeholder](https://example.com/LLIQA4VLM/ae18e246c4e44831b79888339d7c3495/weights.tar) | Shared public visual base + 3×10 adapted checkpoints |
 
 The shared visual state is about **372 MB**, and all thirty LoRA/quality-head checkpoints together are about **161 MB** (decimal MB). Optimizer states are omitted from inference weights. Every exported adapted tensor is checked against the original validation-selected checkpoint. SHA256 values and the selected training updates are in [checkpoints/manifest.json](checkpoints/manifest.json).
@@ -76,15 +80,14 @@ assets/
 │   └── <method>/<sample_id>.png
 ├── lowlight/<sample_id>.png
 ├── reference/<sample_id>.png
-├── annotations/
-│   ├── samples.jsonl
-│   └── source_pairs.jsonl
 └── weights/
     ├── base_visual.pt
     ├── qwen/split_00.pt ... split_09.pt
     ├── deepseek_flash/split_00.pt ... split_09.pt
     └── gpt6_luna/split_00.pt ... split_09.pt
 ```
+
+The committed `annotations/` directory is separate from the extracted `assets/` directory. Use `annotations/samples.jsonl` as the training/evaluation manifest.
 
 `qwen`, `deepseek_flash` and `gpt6_luna` are the archived teacher IDs used in the annotations and checkpoint filenames. Predicting these labels locally does not require any VLM API key.
 
@@ -109,7 +112,7 @@ The benchmark contains **18,040 enhanced images**, from **1,804 low-light inputs
 - All candidates of the same input, and all inputs assigned to the same scene, stay in one role.
 - All three teachers share the exact same splits.
 - The original split file is preserved byte-for-byte as [splits/source_splits.json](splits/source_splits.json). The ten `splits/split_XX.json` files provide the same scene assignments in a portable interface.
-- The portable annotation manifest retains the original `row_index` for prediction/result audits. It contains enhanced images only; the unenhanced input rows are not training/evaluation candidates.
+- The committed [annotation manifest](annotations/samples.jsonl) retains the original `row_index` for prediction/result audits. It contains enhanced images only; the unenhanced input rows are not training/evaluation candidates.
 
 Each `samples.jsonl` row contains `sample_id`, `scene_id`, dataset/method identifiers, a relative image path, its SHA256, and each teacher's total plus four dimension labels. See [docs/DATA.md](docs/DATA.md).
 
@@ -117,7 +120,7 @@ The released training targets use the original VLM fact assignments (`raw_dimens
 
 Normal-exposure reference images were used by the **offline annotation procedure**. They are unnecessary for training or inference of this no-reference model. Missing dimension labels remain missing and are masked during auxiliary supervision. The offline annotation total renormalizes weights over valid dimensions; missing dimensions are not assigned zero.
 
-The image archive also preserves the 1,804 original low-light inputs and 1,804 normal-exposure references for annotation provenance. Their image paths and hashes are in `source_pairs.jsonl`; the no-reference model only reads the enhanced-image manifest.
+The image archive also preserves the 1,804 original low-light inputs and 1,804 normal-exposure references for annotation provenance. Their image paths and hashes are in `annotations/source_pairs.jsonl`; the no-reference model only reads the enhanced-image manifest.
 
 ## Single-image inference
 
@@ -134,7 +137,7 @@ This prints the total score and four auxiliary scores. The released crop recipe 
 
 ```bash
 python -m lliqa4vlm.evaluate \
-  --manifest assets/annotations/samples.jsonl \
+  --manifest annotations/samples.jsonl \
   --split-file splits/split_00.json \
   --data-root assets \
   --teacher qwen \
@@ -150,7 +153,7 @@ To evaluate all thirty checkpoints on explicitly selected GPUs:
 
 ```bash
 python scripts/evaluate_all.py \
-  --manifest assets/annotations/samples.jsonl \
+  --manifest annotations/samples.jsonl \
   --data-root assets \
   --weights-root assets/weights \
   --output runs/retest \
@@ -170,7 +173,7 @@ The script runs one evaluation process per specified GPU and summarizes the comp
 
 ```bash
 python -m lliqa4vlm.train \
-  --manifest assets/annotations/samples.jsonl \
+  --manifest annotations/samples.jsonl \
   --split-file splits/split_00.json \
   --data-root assets \
   --teacher qwen \
@@ -212,6 +215,7 @@ The original CUDA `index_add` view fusion can change the last few floating-point
 
 ```text
 lliqa4vlm/       Standalone model, RGB views, dataset, loss, train/evaluate/infer
+annotations/     Training labels, original descriptions/judgments and exact prompts
 configs/         Released full-model recipe
 splits/          Original split archive and ten portable scene splits
 checkpoints/     SHA256 inventory and validation-selected updates for 30 weights
@@ -219,7 +223,7 @@ reports/         Fresh checkpoint verification and result summaries
 scripts/         Evaluate all weights, summarize results, verify downloaded assets
 tests/           Deterministic geometry, LoRA, auxiliary-head and rank-loss tests
 docs/            Data format and release notes
-downloads.json   Explicit placeholder download links
+downloads.json   Dataset/weight download placeholders; in-repository annotation path
 ```
 
 ## Acknowledgments and licenses

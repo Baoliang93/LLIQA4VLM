@@ -6,15 +6,15 @@
       "sha256": "d3025b4c3e1c606b44ecbc7ad32ff7eaf22d28f3f1698d119e0732916f7f0f5b"
     },
     {
-      "file": "annotations.tar",
-      "bytes": 73635840,
-      "sha256": "c6f1418a03b62145a19bf2522b86ef96a90cc84ad4a9feb472c7a232fe6750c5"
-    },
-    {
       "file": "weights.tar",
       "bytes": 532510720,
       "sha256": "74f5ebfbde2fcae4242fdba3c9f09dfe13fe9b5736c8c9fd77845baf7d0f5758"
     }
   ],
-  "download_links": "Placeholder links in downloads.json; no files uploaded to these URLs."
+  "download_links": "Only image dataset/model weights use the placeholder URLs in downloads.json; annotations are committed in this repository.",
+  "annotations": {
+    "storage": "repository",
+    "path": "annotations/",
+    "checksum_manifest": "annotations/checksums.json"
+  }
 }
