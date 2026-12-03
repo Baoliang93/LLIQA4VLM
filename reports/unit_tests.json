@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "test_count": 6,
+  "command": "python -m unittest discover -s tests -v",
+  "tests": [
+    "LoRA zero initialization and gradient",
+    "MOS independent of auxiliary scalar head outputs",
+    "Multi-scale grid coverage and deterministic crop plans",
+    "Exact duplicate whole-view merging",
+    "Missing dimension masking and rank gradients",
+    "Whole-batch rank loss detects cross-group offsets"
+  ]
+}

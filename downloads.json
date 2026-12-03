@@ -1,0 +1,8 @@
+{
+  "status": "PLACEHOLDER_NOT_LIVE",
+  "base_url": "https://example.com/LLIQA4VLM/ae18e246c4e44831b79888339d7c3495/",
+  "dataset": "https://example.com/LLIQA4VLM/ae18e246c4e44831b79888339d7c3495/dataset.tar",
+  "annotations": "https://example.com/LLIQA4VLM/ae18e246c4e44831b79888339d7c3495/annotations.tar",
+  "weights": "https://example.com/LLIQA4VLM/ae18e246c4e44831b79888339d7c3495/weights.tar",
+  "note": "Reserved example.com placeholder URLs. Replace with hosted release URLs before distributing data."
+}

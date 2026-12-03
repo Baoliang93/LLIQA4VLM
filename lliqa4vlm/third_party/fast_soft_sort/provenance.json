@@ -1,0 +1,11 @@
+{
+  "repository": "https://github.com/google-research/fast-soft-sort",
+  "commit": "6a52ce79869ab16e1e0f39149a84f50f8ad648c5",
+  "sha256": {
+    "fast_soft_sort/pytorch_ops.py": "48c24f051f7ab3eaabd28c500b7287506bf19ec142dfbe778523e8c5deb5afa2",
+    "fast_soft_sort/numpy_ops.py": "3e7764e6f75c63fbe6b465959c42452069c17f4e63d7e545e2b757eae3b50577",
+    "fast_soft_sort/third_party/isotonic.py": "1f0675cfa05dbab18332b2e6c7da925a40c08b617145af214e03644cb185ceab",
+    "LICENSE": "0a3428546fa34277a64d60b372f74f880a1aa9a30b6c96ac76d30740b6ad9326"
+  },
+  "numeric_source_modified": false
+}

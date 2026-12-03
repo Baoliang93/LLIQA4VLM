@@ -1,0 +1,373 @@
+{
+  "format": "LLIQA4VLM-v1",
+  "teachers": [
+    "qwen",
+    "deepseek_flash",
+    "gpt6_luna"
+  ],
+  "splits": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "base": {
+    "file": "weights/base_visual.pt",
+    "sha256": "48eadd597bec98cdd717eef1c2aab9991d745850aef5e105495799bd75320759",
+    "bytes": 371785371,
+    "original_native_sha256": "f982632561effeafd005502d8aee5911679433d3badcf77554002737a5add763"
+  },
+  "checkpoints": [
+    {
+      "teacher": "qwen",
+      "split": 0,
+      "file": "weights/qwen/split_00.pt",
+      "sha256": "1a3d9a1c5518c57a59b146cde8ddd408373d0e616310cf8ee572c4e0edb681e0",
+      "bytes": 5354157,
+      "source_checkpoint_sha256": "53f77e09ac960bd3d54c9e1bda67ea0a77445e6f1cbaea8bef31a897bb441d01",
+      "all_exported_tensors_bitwise_equal": true,
+      "best_step": 120,
+      "validation_global_srcc": 0.6180360032197403
+    },
+    {
+      "teacher": "qwen",
+      "split": 1,
+      "file": "weights/qwen/split_01.pt",
+      "sha256": "bac0321361dc05afbc43525e2bfac1a531cf869583abd8195d87973c66d2b6e9",
+      "bytes": 5354157,
+      "source_checkpoint_sha256": "5bb94d7a2366ef7e4e2cfd5e70e8fc464acba90125b9a127dfd5f5932b509970",
+      "all_exported_tensors_bitwise_equal": true,
+      "best_step": 144,
+      "validation_global_srcc": 0.5759627625904848
+    },
+    {
+      "teacher": "qwen",
+      "split": 2,
+      "file": "weights/qwen/split_02.pt",
+      "sha256": "734dd7e111905bc103825937374ed68cf713dbdaf004734475a7322616822b14",
+      "bytes": 5354157,
+      "source_checkpoint_sha256": "edce431392b3da096c2f3475c65e619ad06b4e78e5350ae73680b1cb5272f30a",
+      "all_exported_tensors_bitwise_equal": true,
+      "best_step": 264,
+      "validation_global_srcc": 0.6344726627215813
+    },
+    {
+      "teacher": "qwen",
+      "split": 3,
+      "file": "weights/qwen/split_03.pt",
+      "sha256": "937d8e3bdb5d9e2e56bac243b3607b173979b6b7feccdc3f70ab2e0fdbf5b88d",
+      "bytes": 5354157,
+      "source_checkpoint_sha256": "cc5daa30d02099d4bd69575745fab892c62e66cdb8b5c0eabfc73307cc0e19d7",
+      "all_exported_tensors_bitwise_equal": true,
+      "best_step": 312,
+      "validation_global_srcc": 0.5683776081050288
+    },
+    {
+      "teacher": "qwen",
+      "split": 4,
+      "file": "weights/qwen/split_04.pt",
+      "sha256": "e2d2b3bf5d8baacb0ae5d5561c6750677f49bf53067b8f6cedfc6d7363dbc6de",
+      "bytes": 5354157,
+      "source_checkpoint_sha256": "d2abdedb6c4fef7036a10a06a63f57d603107638b13fdfd47132f1a4e866ce4a",
+      "all_exported_tensors_bitwise_equal": true,
+      "best_step": 120,
+      "validation_global_srcc": 0.5137998861678221
+    },
+    {
+      "teacher": "qwen",
+      "split": 5,
+      "file": "weights/qwen/split_05.pt",
+      "sha256": "ca6c45ab19d1eb619f04854949503629a135bc4331feec7fba3a5dd002324f20",
+      "bytes": 5354157,
+      "source_checkpoint_sha256": "0d0dcc86b174a064cf3e403f8337ec47f1a59093879815f83b92ad715cd30fe2",
+      "all_exported_tensors_bitwise_equal": true,
+      "best_step": 528,
+      "validation_global_srcc": 0.5415141331535995
+    },
+    {
+      "teacher": "qwen",
+      "split": 6,
+      "file": "weights/qwen/split_06.pt",
+      "sha256": "50e1c6c14911a06b53576dfc251a0ad85c92ac09e64a05f47cd226dc34ae72ce",
+      "bytes": 5354157,
+      "source_checkpoint_sha256": "66e50f5b373efccf0ceccd94c3a5001913de7b3ff8390e161702204a41df04d3",
+      "all_exported_tensors_bitwise_equal": true,
+      "best_step": 216,
+      "validation_global_srcc": 0.6007857545108397
+    },
+    {
+      "teacher": "qwen",
+      "split": 7,
+      "file": "weights/qwen/split_07.pt",
+      "sha256": "23fb045a861d91c1747c45ceefe38f55a94ae3068a51ff84af1b32b4547a484b",
+      "bytes": 5354157,
+      "source_checkpoint_sha256": "a1938c50eca37178a3b06fc653c6cab452758c5615a67f80d175d2431764890d",
+      "all_exported_tensors_bitwise_equal": true,
+      "best_step": 120,
+      "validation_global_srcc": 0.6301196430316857
+    },
+    {
+      "teacher": "qwen",
+      "split": 8,
+      "file": "weights/qwen/split_08.pt",
+      "sha256": "5e8a6824890ffaa68d26818af3f1de1b58a4ff714b20f70c82ad62597f814a19",
+      "bytes": 5354157,
+      "source_checkpoint_sha256": "f7365706d43b7a31200be0a8c4fbf029c7c00636003c9acd2e0c512469b127ef",
+      "all_exported_tensors_bitwise_equal": true,
+      "best_step": 288,
+      "validation_global_srcc": 0.641744902906875
+    },
+    {
+      "teacher": "qwen",
+      "split": 9,
+      "file": "weights/qwen/split_09.pt",
+      "sha256": "62f15bd5a21c00361890a42872ff7d0a7dd3878348c240c9a25bb4bf838fbdfa",
+      "bytes": 5354157,
+      "source_checkpoint_sha256": "6b4d32a7f1e6093da65b2af4966118908c150f84d522325f3e5ee8e5c67760ba",
+      "all_exported_tensors_bitwise_equal": true,
+      "best_step": 216,
+      "validation_global_srcc": 0.6034543624229061
+    },
+    {
+      "teacher": "deepseek_flash",
+      "split": 0,
+      "file": "weights/deepseek_flash/split_00.pt",
+      "sha256": "aedc3eac97e5fc43d73f55700abd8e47c52cdda5139956434dce518a7260948f",
+      "bytes": 5354157,
+      "source_checkpoint_sha256": "0226a37e13c41f8ed8e49f0e13ef6809413e6e77b4f2e2b1136556deb73bb9ed",
+      "all_exported_tensors_bitwise_equal": true,
+      "best_step": 408,
+      "validation_global_srcc": 0.5993741818144216
+    },
+    {
+      "teacher": "deepseek_flash",
+      "split": 1,
+      "file": "weights/deepseek_flash/split_01.pt",
+      "sha256": "cc1fa1cf377fd4cab55f625eeb38a7b375d7fc59c89c2fe2d723a05dd638b7f9",
+      "bytes": 5354157,
+      "source_checkpoint_sha256": "c36cde856a640c46bb3f039df0cff35c8b572dfc3b883a61b4d2e4774382d984",
+      "all_exported_tensors_bitwise_equal": true,
+      "best_step": 168,
+      "validation_global_srcc": 0.5984928455831034
+    },
+    {
+      "teacher": "deepseek_flash",
+      "split": 2,
+      "file": "weights/deepseek_flash/split_02.pt",
+      "sha256": "8b32542383b7a5cdb8ffd8ab3256f1299c61058c66c5c898c5e41df7a276db2d",
+      "bytes": 5354157,
+      "source_checkpoint_sha256": "80ac65d18049b2f7963b4ca4fd545ab6db4dd7abc37f45a48540e53101644139",
+      "all_exported_tensors_bitwise_equal": true,
+      "best_step": 168,
+      "validation_global_srcc": 0.645463347674732
+    },
+    {
+      "teacher": "deepseek_flash",
+      "split": 3,
+      "file": "weights/deepseek_flash/split_03.pt",
+      "sha256": "8ee289d9d84be558b474afd2296e8ce68a638c69b21d57da8a4c28ad50c62231",
+      "bytes": 5354157,
+      "source_checkpoint_sha256": "b8e6aff3bfea8d4c5df3a04da982faad37925d3e51d5a0ff579571f2aadeb844",
+      "all_exported_tensors_bitwise_equal": true,
+      "best_step": 384,
+      "validation_global_srcc": 0.5650909907873611
+    },
+    {
+      "teacher": "deepseek_flash",
+      "split": 4,
+      "file": "weights/deepseek_flash/split_04.pt",
+      "sha256": "ea301d3a92f8faf272240d44e998c7bb4a9d37aea18e23ca03790ff7279745c0",
+      "bytes": 5354157,
+      "source_checkpoint_sha256": "a6038e2235aa25e1883fdb661ec586c1d88dd5b5da9daa09bd5ca5d81d3f972e",
+      "all_exported_tensors_bitwise_equal": true,
+      "best_step": 168,
+      "validation_global_srcc": 0.5118551517831881
+    },
+    {
+      "teacher": "deepseek_flash",
+      "split": 5,
+      "file": "weights/deepseek_flash/split_05.pt",
+      "sha256": "341486dbcf83b2c43c6ce9fd18295d590effdb215a0d9ea459a56212d191d945",
+      "bytes": 5354157,
+      "source_checkpoint_sha256": "bb827fcd449b67784429feb8c99dfe3129ef004d0188f285c686cfa6ea392f74",
+      "all_exported_tensors_bitwise_equal": true,
+      "best_step": 192,
+      "validation_global_srcc": 0.6230167610646937
+    },
+    {
+      "teacher": "deepseek_flash",
+      "split": 6,
+      "file": "weights/deepseek_flash/split_06.pt",
+      "sha256": "d3c2376d891bf88e412e5f61796de45d7c6f7b009f577b7ee839834a14ec43ce",
+      "bytes": 5354157,
+      "source_checkpoint_sha256": "fd418867c78ed1a8d6d7d18f13542bc8233be20119f173a3a1939eb04c9143ed",
+      "all_exported_tensors_bitwise_equal": true,
+      "best_step": 336,
+      "validation_global_srcc": 0.6448464833449044
+    },
+    {
+      "teacher": "deepseek_flash",
+      "split": 7,
+      "file": "weights/deepseek_flash/split_07.pt",
+      "sha256": "09c4929855282df3ef0babadb26cb92ad4817e005e60d8a5169964fb268a08f8",
+      "bytes": 5354157,
+      "source_checkpoint_sha256": "797f3b27edc173fcb94d3497e169caa37f39a0b06ec1f37d4fe07cd2eb4ef771",
+      "all_exported_tensors_bitwise_equal": true,
+      "best_step": 120,
+      "validation_global_srcc": 0.6239538864401093
+    },
+    {
+      "teacher": "deepseek_flash",
+      "split": 8,
+      "file": "weights/deepseek_flash/split_08.pt",
+      "sha256": "c1ad71cc5d399e37117790f0e392739eb5a86bcfa65222db90f911e8dabe4cdd",
+      "bytes": 5354157,
+      "source_checkpoint_sha256": "372f3998467fd07331cdc1d6fef7cb442481a5f1579c1c2e62e25da8590a32b6",
+      "all_exported_tensors_bitwise_equal": true,
+      "best_step": 360,
+      "validation_global_srcc": 0.6433900024208108
+    },
+    {
+      "teacher": "deepseek_flash",
+      "split": 9,
+      "file": "weights/deepseek_flash/split_09.pt",
+      "sha256": "492acb65b96c461b7143810feb5571e7be0266d0fa26f590f595cd788ebadc69",
+      "bytes": 5354157,
+      "source_checkpoint_sha256": "ef3d2e71ee8cd2af706d675a9a4a9f4c1d721beaee0498b9ef1ca34ca9a4a2a7",
+      "all_exported_tensors_bitwise_equal": true,
+      "best_step": 168,
+      "validation_global_srcc": 0.6017676995027048
+    },
+    {
+      "teacher": "gpt6_luna",
+      "split": 0,
+      "file": "weights/gpt6_luna/split_00.pt",
+      "sha256": "9b3328e6f085ebb224c03fce146d82bbe02e4522b42de0cbb4574eb790e43d41",
+      "bytes": 5354157,
+      "source_checkpoint_sha256": "811e23988d03bc0a3038727567974db90cc896e6011d27d5c0d19f85e41b879e",
+      "all_exported_tensors_bitwise_equal": true,
+      "best_step": 288,
+      "validation_global_srcc": 0.6666223626507968
+    },
+    {
+      "teacher": "gpt6_luna",
+      "split": 1,
+      "file": "weights/gpt6_luna/split_01.pt",
+      "sha256": "3b437e19fbb8af170e0d10b6cdb38d3be906115066dc48289a1b8ec1e7499696",
+      "bytes": 5354157,
+      "source_checkpoint_sha256": "869707f10a09ebe015de467ef1d11ca1c7739244559338431cabf2be5a4970fc",
+      "all_exported_tensors_bitwise_equal": true,
+      "best_step": 192,
+      "validation_global_srcc": 0.6002347094229904
+    },
+    {
+      "teacher": "gpt6_luna",
+      "split": 2,
+      "file": "weights/gpt6_luna/split_02.pt",
+      "sha256": "3af07efb2e926da0fbb30d9f69a72b7c6ec610bb84df729e8338b361bf6199f1",
+      "bytes": 5354157,
+      "source_checkpoint_sha256": "9119f298f02221f4a0195a610f072277ba5d3db0c99eadcf0f28fdbc20a80df2",
+      "all_exported_tensors_bitwise_equal": true,
+      "best_step": 432,
+      "validation_global_srcc": 0.6621737050830429
+    },
+    {
+      "teacher": "gpt6_luna",
+      "split": 3,
+      "file": "weights/gpt6_luna/split_03.pt",
+      "sha256": "3e125888027069fc9fa22ea2e8dbd2b618326eab3427ec00a6ab14faaac2f070",
+      "bytes": 5354157,
+      "source_checkpoint_sha256": "14a967d10d845067d4bdde4ffda074a1fcb339f1ef37026f6a8cd3f7c7c77336",
+      "all_exported_tensors_bitwise_equal": true,
+      "best_step": 312,
+      "validation_global_srcc": 0.5836821590294626
+    },
+    {
+      "teacher": "gpt6_luna",
+      "split": 4,
+      "file": "weights/gpt6_luna/split_04.pt",
+      "sha256": "913110d01d1b0425f3c061d41c0ebc4904db8fe8ecbd8330132a364439734079",
+      "bytes": 5354157,
+      "source_checkpoint_sha256": "2e4f41b6ae2f1a09a4db3bd8173da1c2ef8f05c5223732a5f1f4a87ae52c033a",
+      "all_exported_tensors_bitwise_equal": true,
+      "best_step": 72,
+      "validation_global_srcc": 0.49874997188651626
+    },
+    {
+      "teacher": "gpt6_luna",
+      "split": 5,
+      "file": "weights/gpt6_luna/split_05.pt",
+      "sha256": "a7f126c1090a6a2b749b29937cb68c0b45df7ada8957df5b924b18444b93a386",
+      "bytes": 5354157,
+      "source_checkpoint_sha256": "fd6e204efa15d3b9920497511fad6e137ea2ade7c4444f3bc0de848afe517d5a",
+      "all_exported_tensors_bitwise_equal": true,
+      "best_step": 168,
+      "validation_global_srcc": 0.5848301392124817
+    },
+    {
+      "teacher": "gpt6_luna",
+      "split": 6,
+      "file": "weights/gpt6_luna/split_06.pt",
+      "sha256": "14d3ef93342e1e37e25c528e0af6120b5726324c36672bf686db3a4077823bbd",
+      "bytes": 5354157,
+      "source_checkpoint_sha256": "e3cacbac1242f77be60613d64feab8b48484363ec72d739f23f73a93d924751c",
+      "all_exported_tensors_bitwise_equal": true,
+      "best_step": 288,
+      "validation_global_srcc": 0.6497755963150276
+    },
+    {
+      "teacher": "gpt6_luna",
+      "split": 7,
+      "file": "weights/gpt6_luna/split_07.pt",
+      "sha256": "5ae0731fdb3bb5ef4bd0b99b89fb40ff2558c64fb3206adb87b499091ef37388",
+      "bytes": 5354157,
+      "source_checkpoint_sha256": "5f89168667dcf9fdddeda9bc49ccb3677f0f868c7a38643f394ab1afd2060f76",
+      "all_exported_tensors_bitwise_equal": true,
+      "best_step": 192,
+      "validation_global_srcc": 0.6238400528815731
+    },
+    {
+      "teacher": "gpt6_luna",
+      "split": 8,
+      "file": "weights/gpt6_luna/split_08.pt",
+      "sha256": "0f7143d777dcc6c2098088d2b674781e5176e0ac531ebd48425dc5a2f690fd7e",
+      "bytes": 5354157,
+      "source_checkpoint_sha256": "9c3e6732ac4eada0b0aa21bd43cd3aa0db37bae2b8eacd15dee6b176114f68d6",
+      "all_exported_tensors_bitwise_equal": true,
+      "best_step": 312,
+      "validation_global_srcc": 0.6818495398535737
+    },
+    {
+      "teacher": "gpt6_luna",
+      "split": 9,
+      "file": "weights/gpt6_luna/split_09.pt",
+      "sha256": "917e93f63f63581e07df7a3714c30b4d826e7a8539dc0cb9495ea7ea1826e367",
+      "bytes": 5354157,
+      "source_checkpoint_sha256": "a31aad45168dcdb222c5e00ce160d70ecbab9acbb609a64280cbc7babfd19abf",
+      "all_exported_tensors_bitwise_equal": true,
+      "best_step": 192,
+      "validation_global_srcc": 0.6111457617076046
+    }
+  ],
+  "manifest": {
+    "file": "annotations/samples.jsonl",
+    "sha256": "608ac5769b69cb484288f331151253854e8609221b09973f29d82bc826ca02e8"
+  },
+  "source_items_sha256": "5fd25d5dd5d23d05cc188a09db07f40820dbdbdfc82068bd859441f9d79a1f33",
+  "source_splits_sha256": "a70ee11bd19255e10a36040cd36b4b3eff4678d5fff6217933936fdab286de79",
+  "enhanced_images": 18040,
+  "input_groups": 1804,
+  "scenes": 1295,
+  "dimensions": [
+    "objects",
+    "attributes",
+    "relations",
+    "details"
+  ]
+}
