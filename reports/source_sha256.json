@@ -26,7 +26,7 @@
     "scripts/evaluate_all.py": "a4164aaf87759d22ca14eeb317b5d1c2f992f539a0eaf4a2057422bdab95d835",
     "scripts/summarize.py": "db72b1f5bb130b5514dd40fe30a7076acf9390c8a3182a6cfeba9a22934e54a4",
     "scripts/verify_annotations.py": "74023bcfb54c489bcdb41091b6565d1ce5c131402c317f4dc93a5d74aaf31ce4",
-    "scripts/verify_assets.py": "7a11fa16df3fbffe83823b556148c05806d4bac4567a230c90de8ca7a3b2c939",
+    "scripts/verify_assets.py": "89bf4b43cf929fb37aa7110c813c7109835e47857c24cca03c6f72db70b977eb",
     "tests/test_core.py": "3c64b64ef1ce65cdeef26d7c31e98a9ecc22c239e755b16b9c71b1e6d9936539"
   }
 }
